@@ -171,11 +171,17 @@
   .absolute {
     position: absolute;
   }
+  .top-\[200px\] {
+    top: 200px;
+  }
   .top-\[280px\] {
     top: 280px;
   }
   .top-\[300px\] {
     top: 300px;
+  }
+  .top-\[390px\] {
+    top: 390px;
   }
   .top-\[400px\] {
     top: 400px;
@@ -221,6 +227,12 @@
   }
   .top-\[2830px\] {
     top: 2830px;
+  }
+  .top-\[2831px\] {
+    top: 2831px;
+  }
+  .top-\[2833px\] {
+    top: 2833px;
   }
   .top-\[2835px\] {
     top: 2835px;
@@ -282,6 +294,15 @@
   .top-\[3000px\] {
     top: 3000px;
   }
+  .top-\[3200px\] {
+    top: 3200px;
+  }
+  .top-\[3600px\] {
+    top: 3600px;
+  }
+  .top-\[3900px\] {
+    top: 3900px;
+  }
   .top-\[4000px\] {
     top: 4000px;
   }
@@ -329,6 +350,9 @@
   }
   .left-\[700px\] {
     left: 700px;
+  }
+  .left-\[750px\] {
+    left: 750px;
   }
   .left-\[800px\] {
     left: 800px;
@@ -381,6 +405,9 @@
   .mt-\[30px\] {
     margin-top: 30px;
   }
+  .mt-\[80px\] {
+    margin-top: 80px;
+  }
   .mt-\[130px\] {
     margin-top: 130px;
   }
@@ -389,6 +416,9 @@
   }
   .mr-\[20px\] {
     margin-right: 20px;
+  }
+  .mb-\[80px\] {
+    margin-bottom: 80px;
   }
   .ml-\[10\%\] {
     margin-left: 10%;
@@ -519,6 +549,9 @@
   .w-\[576px\] {
     width: 576px;
   }
+  .w-\[676px\] {
+    width: 676px;
+  }
   .w-\[708px\] {
     width: 708px;
   }
@@ -604,8 +637,14 @@
   .pt-\[50px\] {
     padding-top: 50px;
   }
+  .pt-\[80px\] {
+    padding-top: 80px;
+  }
   .pt-\[130px\] {
     padding-top: 130px;
+  }
+  .pb-\[80px\] {
+    padding-bottom: 80px;
   }
   .pl-\[30px\] {
     padding-left: 30px;
@@ -674,9 +713,24 @@
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
+  .md\:mt-\[100px\] {
+    @media (width >= 48rem) {
+      margin-top: 100px;
+    }
+  }
+  .md\:mt-\[130px\] {
+    @media (width >= 48rem) {
+      margin-top: 130px;
+    }
+  }
   .md\:mr-\[0px\] {
     @media (width >= 48rem) {
       margin-right: 0px;
+    }
+  }
+  .md\:mb-\[100px\] {
+    @media (width >= 48rem) {
+      margin-bottom: 100px;
     }
   }
   .md\:ml-\[33px\] {
@@ -734,6 +788,16 @@
       gap: 500px;
     }
   }
+  .md\:pt-\[100px\] {
+    @media (width >= 48rem) {
+      padding-top: 100px;
+    }
+  }
+  .md\:pb-\[100px\] {
+    @media (width >= 48rem) {
+      padding-bottom: 100px;
+    }
+  }
   .md\:pl-\[35px\] {
     @media (width >= 48rem) {
       padding-left: 35px;
@@ -742,6 +806,11 @@
   .md\:text-\[50px\] {
     @media (width >= 48rem) {
       font-size: 50px;
+    }
+  }
+  .xl\:top-\[2833px\] {
+    @media (width >= 80rem) {
+      top: 2833px;
     }
   }
   .xl\:top-\[2835px\] {
@@ -754,6 +823,36 @@
       top: 2923px;
     }
   }
+  .xl\:left-\[82px\] {
+    @media (width >= 80rem) {
+      left: 82px;
+    }
+  }
+  .xl\:left-\[750px\] {
+    @media (width >= 80rem) {
+      left: 750px;
+    }
+  }
+  .xl\:left-\[790px\] {
+    @media (width >= 80rem) {
+      left: 790px;
+    }
+  }
+  .xl\:left-\[800px\] {
+    @media (width >= 80rem) {
+      left: 800px;
+    }
+  }
+  .xl\:left-\[810px\] {
+    @media (width >= 80rem) {
+      left: 810px;
+    }
+  }
+  .xl\:left-\[820px\] {
+    @media (width >= 80rem) {
+      left: 820px;
+    }
+  }
   .xl\:left-\[827px\] {
     @media (width >= 80rem) {
       left: 827px;
@@ -762,6 +861,16 @@
   .xl\:mt-\[0px\] {
     @media (width >= 80rem) {
       margin-top: 0px;
+    }
+  }
+  .xl\:mt-\[130px\] {
+    @media (width >= 80rem) {
+      margin-top: 130px;
+    }
+  }
+  .xl\:mb-\[130px\] {
+    @media (width >= 80rem) {
+      margin-bottom: 130px;
     }
   }
   .xl\:ml-\[10\%\] {
@@ -814,6 +923,11 @@
       width: 576px;
     }
   }
+  .xl\:w-\[676px\] {
+    @media (width >= 80rem) {
+      width: 676px;
+    }
+  }
   .xl\:w-\[1140px\] {
     @media (width >= 80rem) {
       width: 1140px;
@@ -822,6 +936,16 @@
   .xl\:flex-row {
     @media (width >= 80rem) {
       flex-direction: row;
+    }
+  }
+  .xl\:pt-\[130px\] {
+    @media (width >= 80rem) {
+      padding-top: 130px;
+    }
+  }
+  .xl\:pb-\[130px\] {
+    @media (width >= 80rem) {
+      padding-bottom: 130px;
     }
   }
   .xl\:pl-\[180px\] {
